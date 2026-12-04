@@ -1,0 +1,14 @@
+[     2s] train: 835 エラ → 4 に 1 つで 209 エラ・1,082,697 行
+[    37s] 学習済み: small（100 本）→ /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/models/v6_small.txt
+[   113s] 学習済み: medium（350 本）→ /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/models/v6_medium.txt
+[   115s] validation: 400 エラ・2,667,831 行
+[   150s] taichi: CORR 0.0123（std 0.0159・平均/std 0.77・正のエラ 78%）
+[   190s] taichi_fn: CORR 0.0108（std 0.0174・平均/std 0.62・正のエラ 71%）
+[   226s] taichi_md: CORR 0.0254（std 0.0186・平均/std 1.37・正のエラ 91%）
+[   266s] taichi_mdfn: CORR 0.0260（std 0.0189・平均/std 1.38・正のエラ 94%）
+[   266s] 作成: /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/uploads/v6_taichi_predict.pkl（6.5MB）
+[   266s] 作成: /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/uploads/v6_taichi_fn_predict.pkl（6.5MB）
+[   266s] 作成: /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/uploads/v6_taichi_md_predict.pkl（6.6MB）
+[   266s] 作成: /Users/goyataichi/ワークスペース/検証/verification-lab/competitions/numerai/uploads/v6_taichi_mdfn_predict.pkl（6.6MB）
+[   266s] 終わり / Python 3.12.13（アップロードは numerai_predict_py_3_12 を選ぶ）
+rc=0
