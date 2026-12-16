@@ -1,0 +1,21 @@
+コスト表 済（欠けを埋めた行: med 7・max 7）
+データ準備 済 69s
+2014: A n=2413 sum=56 | B n=2261 sum=37 | 23s
+2015: A n=2427 sum=120 | B n=2212 sum=128 | 24s
+2016: A n=2337 sum=207 | B n=2131 sum=166 | 25s
+2017: A n=2535 sum=166 | B n=2345 sum=143 | 27s
+2018: A n=2619 sum=111 | B n=2407 sum=90 | 28s
+2019: A n=2808 sum=381 | B n=2616 sum=329 | 30s
+2020: A n=2911 sum=73 | B n=2750 sum=57 | 31s
+2021: A n=2777 sum=76 | B n=2567 sum=105 | 34s
+2022: A n=2709 sum=36 | B n=2566 sum=22 | 35s
+2023: A n=2658 sum=22 | B n=2486 sum=46 | 36s
+2024: A n=2694 sum=87 | B n=2519 sum=58 | 39s
+A R_duka {"n": 28888, "mean_R": 0.0462, "t": 4.7194, "total_R": 1334.7223, "max_dd_R": -134.0759, "annual_R_per_dd": 0.905, "pos_years": 11, "fx_n": 20787, "fx_total_R": 848.9363, "fx_mean_R": 0.0408, "nonfx_total_R": 485.786}
+A R_xm_med {"n": 28888, "mean_R": -0.0198, "t": -2.0818, "total_R": -571.4091, "max_dd_R": -678.3679, "annual_R_per_dd": -0.0766, "pos_years": 2, "fx_n": 20787, "fx_total_R": -1002.0575, "fx_mean_R": -0.0482, "nonfx_total_R": 430.6484}
+A R_xm_max {"n": 28888, "mean_R": -0.0337, "t": -3.511, "total_R": -973.5239, "max_dd_R": -1055.7371, "annual_R_per_dd": -0.0838, "pos_years": 1, "fx_n": 20787, "fx_total_R": -1391.0881, "fx_mean_R": -0.0669, "nonfx_total_R": 417.5642}
+B R_duka {"n": 26860, "mean_R": 0.044, "t": 4.3959, "total_R": 1180.897, "max_dd_R": -135.8769, "annual_R_per_dd": 0.7901, "pos_years": 11, "fx_n": 18759, "fx_total_R": 695.111, "fx_mean_R": 0.0371, "nonfx_total_R": 485.786}
+B R_xm_med {"n": 26860, "mean_R": -0.0133, "t": -1.3429, "total_R": -357.3922, "max_dd_R": -463.7839, "annual_R_per_dd": -0.0701, "pos_years": 3, "fx_n": 18759, "fx_total_R": -788.0407, "fx_mean_R": -0.042, "nonfx_total_R": 430.6484}
+B R_xm_max {"n": 26860, "mean_R": -0.0172, "t": -1.738, "total_R": -463.2066, "max_dd_R": -561.7296, "annual_R_per_dd": -0.075, "pos_years": 3, "fx_n": 18759, "fx_total_R": -880.7708, "fx_mean_R": -0.047, "nonfx_total_R": 417.5642}
+再現 {'n': 28888, 'total_R': 1334.7, 'ok': True} | 日次差 {"R_duka": {"t": -1.6662413146585882, "mean_R_per_day": -0.04995487078137371}, "R_xm_med": {"t": 2.562675534184139, "mean_R_per_day": 0.07774830594456153}, "R_xm_max": {"t": 5.932632860128762, "mean_R_per_day": 0.18068004249304753}} | 判定 {'t_B_gt_A': True, 'annR_per_dd_B_ge_A': True, 'fx_total_B_gt_A': True} 支持
+done
