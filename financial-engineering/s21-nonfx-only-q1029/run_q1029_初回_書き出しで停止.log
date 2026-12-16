@@ -1,0 +1,28 @@
+データ準備 済 70s  指数と金: ['XAUUSD', 'US500', 'USTECH', 'GER40', 'JPN225']
+2014: A n=2413 sum=56 | C1 n=452 sum=-17 | C2 n=765 sum=-36 | C3 n=772 sum=-11 | 29s
+2015: A n=2427 sum=120 | C1 n=430 sum=-5 | C2 n=652 sum=-68 | C3 n=691 sum=19 | 33s
+2016: A n=2337 sum=207 | C1 n=348 sum=19 | C2 n=656 sum=-2 | C3 n=658 sum=-75 | 35s
+2017: A n=2535 sum=166 | C1 n=467 sum=21 | C2 n=793 sum=6 | C3 n=792 sum=-21 | 38s
+2018: A n=2619 sum=111 | C1 n=565 sum=15 | C2 n=851 sum=11 | C3 n=901 sum=17 | 40s
+2019: A n=2808 sum=381 | C1 n=716 sum=126 | C2 n=901 sum=86 | C3 n=1015 sum=90 | 44s
+2020: A n=2911 sum=73 | C1 n=911 sum=38 | C2 n=921 sum=23 | C3 n=967 sum=-17 | 45s
+2021: A n=2777 sum=76 | C1 n=995 sum=80 | C2 n=921 sum=76 | C3 n=933 sum=-8 | 47s
+2022: A n=2709 sum=36 | C1 n=951 sum=72 | C2 n=876 sum=73 | C3 n=921 sum=80 | 55s
+2023: A n=2658 sum=22 | C1 n=1080 sum=49 | C2 n=852 sum=68 | C3 n=887 sum=-8 | 62s
+2024: A n=2694 sum=87 | C1 n=1186 sum=88 | C2 n=873 sum=88 | C3 n=888 sum=91 | 64s
+Traceback (most recent call last):
+  File "/Users/goyataichi/ワークスペース/検証/verification-lab/financial-engineering/s21-nonfx-only-q1029/kensho_s21_nonfx_only_q1029.py", line 105, in <module>
+    main()
+  File "/Users/goyataichi/ワークスペース/検証/verification-lab/financial-engineering/s21-nonfx-only-q1029/kensho_s21_nonfx_only_q1029.py", line 94, in main
+    json.dump(res, open(os.path.join(a.out, "result_q1029.json"), "w"), ensure_ascii=False, indent=1, default=str)
+  File "/Users/goyataichi/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/Users/goyataichi/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Users/goyataichi/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/goyataichi/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/goyataichi/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/encoder.py", line 377, in _iterencode_dict
+    raise TypeError(f'keys must be str, int, float, bool or None, '
+TypeError: keys must be str, int, float, bool or None, not tuple

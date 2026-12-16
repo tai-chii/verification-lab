@@ -75,7 +75,7 @@ def main():
         for col in ("R_duka", "R_xm_med", "R_kiwami", "R_long_duka"):
             st, p = Q27.summarize(tr, None, col); res[k][col] = st; P[(k, col)] = p
         nf = tr[~tr["fx"]]
-        res[k]["by_sym"] = nf.groupby("sym")[["R_duka", "R_xm_med", "R_kiwami"]].agg(["size", "sum"]).round(1).to_dict()
+        res[k]["by_sym"] = nf.groupby("sym").agg(n=("R", "size"), duka=("R_duka", "sum"), xm=("R_xm_med", "sum"), kiwami=("R_kiwami", "sum")).round(1).reset_index().to_dict("records")  # 2026-12-17: 初回は列が組で JSON に書けず止まった（計算は同じ）
         res[k]["by_side"] = nf.groupby("side").agg(n=("R", "size"), duka=("R_duka", "mean"), xm=("R_xm_med", "mean"), kiwami=("R_kiwami", "mean")).round(4).reset_index().to_dict("records")
     res["reproduce_Q1027_A"] = dict(n=res["A"]["R_duka"]["n"], total_R=round(res["A"]["R_duka"]["total_R"], 1), ok=bool(res["A"]["R_duka"]["n"] == 28888))
     res["C1_equals_A_nonfx"] = bool(len(T["C1"]) == int((~T["A"]["fx"]).sum()) and abs(T["C1"]["R"].sum() - T["A"].loc[~T["A"]["fx"], "R"].sum()) < 1e-6)

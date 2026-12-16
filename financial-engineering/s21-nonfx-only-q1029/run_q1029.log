@@ -1,0 +1,34 @@
+データ準備 済 76s  指数と金: ['XAUUSD', 'US500', 'USTECH', 'GER40', 'JPN225']
+2014: A n=2413 sum=56 | C1 n=452 sum=-17 | C2 n=765 sum=-36 | C3 n=772 sum=-11 | 35s
+2015: A n=2427 sum=120 | C1 n=430 sum=-5 | C2 n=652 sum=-68 | C3 n=691 sum=19 | 39s
+2016: A n=2337 sum=207 | C1 n=348 sum=19 | C2 n=656 sum=-2 | C3 n=658 sum=-75 | 45s
+2017: A n=2535 sum=166 | C1 n=467 sum=21 | C2 n=793 sum=6 | C3 n=792 sum=-21 | 48s
+2018: A n=2619 sum=111 | C1 n=565 sum=15 | C2 n=851 sum=11 | C3 n=901 sum=17 | 55s
+2019: A n=2808 sum=381 | C1 n=716 sum=126 | C2 n=901 sum=86 | C3 n=1015 sum=90 | 59s
+2020: A n=2911 sum=73 | C1 n=911 sum=38 | C2 n=921 sum=23 | C3 n=967 sum=-17 | 64s
+2021: A n=2777 sum=76 | C1 n=995 sum=80 | C2 n=921 sum=76 | C3 n=933 sum=-8 | 69s
+2022: A n=2709 sum=36 | C1 n=951 sum=72 | C2 n=876 sum=73 | C3 n=921 sum=80 | 79s
+2023: A n=2658 sum=22 | C1 n=1080 sum=49 | C2 n=852 sum=68 | C3 n=887 sum=-8 | 84s
+2024: A n=2694 sum=87 | C1 n=1186 sum=88 | C2 n=873 sum=88 | C3 n=888 sum=91 | 90s
+A R_duka {"n": 28888, "mean_R": 0.0462, "t": 4.7194, "total_R": 1334.7223, "max_dd_R": -134.0759, "annual_R_per_dd": 0.905, "pos_years": 11, "fx_n": 20787, "nonfx_total_R": 485.786}
+A R_xm_med {"n": 28888, "mean_R": -0.0198, "t": -2.0818, "total_R": -571.4091, "max_dd_R": -678.3679, "annual_R_per_dd": -0.0766, "pos_years": 2, "fx_n": 20787, "nonfx_total_R": 430.6484}
+A R_kiwami {"n": 28888, "mean_R": 0.0096, "t": 0.9449, "total_R": 275.8966, "max_dd_R": -247.1564, "annual_R_per_dd": 0.1015, "pos_years": 6, "fx_n": 20787, "nonfx_total_R": 514.3584}
+A R_long_duka {"n": 28888, "mean_R": -0.027, "t": -2.8322, "total_R": -778.9855, "max_dd_R": -826.4853, "annual_R_per_dd": -0.0857, "pos_years": 2, "fx_n": 20787, "nonfx_total_R": 185.7401}
+A 年 {2014: -101.8, 2015: -39.1, 2016: 20.1, 2017: -47.9, 2018: -152.2, 2019: 178.7, 2020: -125.1, 2021: -53.8, 2022: -94.0, 2023: -125.2, 2024: -31.2} | 売買の向き [{'side': '売り', 'n': 2633, 'duka': 0.0042, 'xm': -0.0012, 'kiwami': 0.0105}, {'side': '買い', 'n': 5468, 'duka': 0.0868, 'xm': 0.0793, 'kiwami': 0.089}]
+C1 R_duka {"n": 8101, "mean_R": 0.06, "t": 3.3635, "total_R": 485.786, "max_dd_R": -80.3685, "annual_R_per_dd": 0.5495, "pos_years": 9, "fx_n": 0, "nonfx_total_R": 485.786}
+C1 R_xm_med {"n": 8101, "mean_R": 0.0532, "t": 2.982, "total_R": 430.6484, "max_dd_R": -80.5009, "annual_R_per_dd": 0.4863, "pos_years": 9, "fx_n": 0, "nonfx_total_R": 430.6484}
+C1 R_kiwami {"n": 8101, "mean_R": 0.0635, "t": 3.5631, "total_R": 514.3584, "max_dd_R": -77.2041, "annual_R_per_dd": 0.6057, "pos_years": 9, "fx_n": 0, "nonfx_total_R": 514.3584}
+C1 R_long_duka {"n": 8101, "mean_R": 0.0229, "t": 1.2406, "total_R": 185.7401, "max_dd_R": -168.35, "annual_R_per_dd": 0.1003, "pos_years": 4, "fx_n": 0, "nonfx_total_R": 185.7401}
+C1 年 {2014: -17.7, 2015: -6.1, 2016: 18.5, 2017: 18.1, 2018: 10.5, 2019: 122.4, 2020: 30.5, 2021: 74.1, 2022: 63.5, 2023: 38.8, 2024: 77.9} | 売買の向き [{'side': '売り', 'n': 2633, 'duka': 0.0042, 'xm': -0.0012, 'kiwami': 0.0105}, {'side': '買い', 'n': 5468, 'duka': 0.0868, 'xm': 0.0793, 'kiwami': 0.089}]
+C2 R_duka {"n": 9061, "mean_R": 0.0359, "t": 2.1342, "total_R": 325.2814, "max_dd_R": -184.0211, "annual_R_per_dd": 0.1607, "pos_years": 8, "fx_n": 0, "nonfx_total_R": 325.2814}
+C2 R_xm_med {"n": 9061, "mean_R": 0.0295, "t": 1.7558, "total_R": 267.629, "max_dd_R": -190.7313, "annual_R_per_dd": 0.1276, "pos_years": 7, "fx_n": 0, "nonfx_total_R": 267.629}
+C2 R_kiwami {"n": 9061, "mean_R": 0.0405, "t": 2.408, "total_R": 366.6813, "max_dd_R": -165.3381, "annual_R_per_dd": 0.2016, "pos_years": 9, "fx_n": 0, "nonfx_total_R": 366.6813}
+C2 R_long_duka {"n": 9061, "mean_R": 0.0153, "t": 0.8808, "total_R": 138.4412, "max_dd_R": -238.9792, "annual_R_per_dd": 0.0527, "pos_years": 5, "fx_n": 0, "nonfx_total_R": 138.4412}
+C2 年 {2014: -38.4, 2015: -67.8, 2016: -2.6, 2017: -0.5, 2018: 3.4, 2019: 80.5, 2020: 15.5, 2021: 70.9, 2022: 65.8, 2023: 60.8, 2024: 79.9} | 売買の向き [{'side': '売り', 'n': 2982, 'duka': -0.0275, 'xm': -0.0313, 'kiwami': -0.0187}, {'side': '買い', 'n': 6079, 'duka': 0.067, 'xm': 0.0594, 'kiwami': 0.0695}]
+C3 R_duka {"n": 9425, "mean_R": 0.0166, "t": 1.058, "total_R": 156.399, "max_dd_R": -142.5087, "annual_R_per_dd": 0.0998, "pos_years": 5, "fx_n": 0, "nonfx_total_R": 156.399}
+C3 R_xm_med {"n": 9425, "mean_R": 0.0091, "t": 0.5601, "total_R": 85.3493, "max_dd_R": -149.8011, "annual_R_per_dd": 0.0518, "pos_years": 5, "fx_n": 0, "nonfx_total_R": 85.3493}
+C3 R_kiwami {"n": 9425, "mean_R": 0.0204, "t": 1.3086, "total_R": 192.1374, "max_dd_R": -133.4515, "annual_R_per_dd": 0.1309, "pos_years": 5, "fx_n": 0, "nonfx_total_R": 192.1374}
+C3 R_long_duka {"n": 9425, "mean_R": -0.0125, "t": -0.7795, "total_R": -117.5895, "max_dd_R": -350.649, "annual_R_per_dd": -0.0305, "pos_years": 4, "fx_n": 0, "nonfx_total_R": -117.5895}
+C3 年 {2014: -14.8, 2015: 16.0, 2016: -77.4, 2017: -26.8, 2018: 10.8, 2019: 83.4, 2020: -25.9, 2021: -14.9, 2022: 72.8, 2023: -18.4, 2024: 80.5} | 売買の向き [{'side': '売り', 'n': 4034, 'duka': -0.028, 'xm': -0.034, 'kiwami': -0.0207}, {'side': '買い', 'n': 5391, 'duka': 0.0499, 'xm': 0.0413, 'kiwami': 0.0511}]
+再現 {'n': 28888, 'total_R': 1334.7, 'ok': True} C1=A の指数と金 True | 日次差 t {"C1": {"R_duka": -3.6824509667595557, "R_xm_med": 4.473165178665396, "R_kiwami": 1.1036946064101751}, "C2": {"R_duka": -4.174411491082689, "R_xm_med": 3.569467706768046, "R_kiwami": 0.4295957039146871}, "C3": {"R_duka": -4.216627979693301, "R_xm_med": 2.388906373699988, "R_kiwami": -0.2794060932854144}}
+判定 {'t_C1_gt_A': True, 'annR_per_dd_C1_ge_A': True, 't_C1_ge_2': True} 支持 | 参考 {'C2': False, 'C3': False} | done 747 s
